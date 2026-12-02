@@ -1,8 +1,0 @@
-services:
-  - type: web
-    name: red-panda-survival-live
-    runtime: node
-    plan: free
-    buildCommand: npm install
-    startCommand: npm start
-    healthCheckPath: /
